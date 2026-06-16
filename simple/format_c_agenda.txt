@@ -1,0 +1,18 @@
+MEETING MINUTES
+Date: June 15, 2025
+Attendees: John, Sarah, Mike
+
+AGENDA ITEM 1: Budget Review
+  - Discussion: Team reviewed Q2 budget spending.
+  - Decision: Budget approved at $50,000 for next quarter.
+  - Action: Sarah to prepare budget report by June 20.
+
+AGENDA ITEM 2: Product Launch
+  - Discussion: Discussed launch timeline and marketing strategy.
+  - Decision: Launch date set for August 1.
+  - Action: Mike to coordinate with marketing team by July 15.
+
+AGENDA ITEM 3: Resource Allocation
+  - Discussion: Need additional developer for the project.
+  - Decision: Hire 2 contractors to support the team.
+  - Action: John to post job listing by Friday.

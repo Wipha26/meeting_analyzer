@@ -1,0 +1,12 @@
+Meeting: Project Kickoff
+Date: 2025-06-01
+Participants: Alice, Bob, Charlie
+
+Alice: Let's start with the timeline.
+Bob: I think we need 3 months for this project.
+Charlie: Agreed. I will prepare the project plan by June 10.
+Alice: Great. What about the budget?
+Bob: We should allocate $50,000 for the first phase.
+Decision: Project duration is 3 months with budget of $50,000.
+Action: Bob to send invoice by June 7.
+Action: Charlie to prepare project plan by June 10.

@@ -1,0 +1,10 @@
+Meeting: Weekly Sync
+Date: 2025-06-10
+Participants: Team Lead, Dev1, Dev2
+
+Team Lead: Let's discuss the project timeline.
+Dev1: I think we need more time to complete the features.
+Dev2: I agree, there are too many unknowns right now.
+Team Lead: We should think about this more carefully.
+Dev1: Maybe we can revisit this next week?
+Dev2: Yes, let's schedule another meeting to decide.

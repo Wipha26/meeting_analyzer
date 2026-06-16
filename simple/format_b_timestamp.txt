@@ -1,0 +1,10 @@
+[00:00:05] Alice Johnson: Good morning everyone. Let's begin our sprint planning meeting.
+[00:00:30] Bob Smith: Morning. I think we should start with the backlog review.
+[00:01:15] Alice Johnson: Agreed. We have 3 main priorities this sprint.
+[00:02:00] Bob Smith: I'll handle the user authentication module.
+[00:02:30] Charlie Chen: I'll take the dashboard feature.
+[00:03:00] Alice Johnson: Decision: We will use React for the frontend.
+[00:03:30] Bob Smith: I'll send the technical specs by EOD Friday.
+[00:04:00] Charlie Chen: I'll prepare the mockups by next Monday.
+Action: Bob to send technical specs by Friday.
+Action: Charlie to prepare mockups by Monday.

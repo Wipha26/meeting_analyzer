@@ -1,0 +1,9 @@
+Meeting: Planning Session
+Date: 2025-06-12
+Participants: Manager, Alice, Bob
+
+Manager: We need to submit the quarterly report soon.
+Alice: I'll start working on the financial section.
+Bob: I'll handle the sales data analysis.
+Manager: Perfect. Let's make sure everything is ready by the deadline.
+Action: Submit quarterly report by next Monday.
